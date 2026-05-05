@@ -1,0 +1,22 @@
+# Keil 编译输出目录（Objects/Listings 里的所有文件都忽略）
+project/Objects/
+project/Listings/
+
+# Keil 编译生成的临时文件
+*.axf
+*.bin
+*.hex
+*.elf
+*.o
+*.d
+*.crf
+*.lnp
+*.map
+*.scvd
+*.dep
+*.bak
+*.uvgui.*
+
+# 系统无关文件
+.DS_Store
+Thumbs.db
